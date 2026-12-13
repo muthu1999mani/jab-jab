@@ -6,10 +6,10 @@ const KIOSK_VIEWS = {
     alt: 'JAB JAB official botanical beverage kiosk storefront',
     caption: 'Forest green fluted timber, travertine stone counter & champagne gold trim.',
   },
-  mall: {
-    src: 'assets/images/kiosk-dubai.jpg',
-    alt: 'JAB JAB luxury mall and outdoor botanical beverage kiosk',
-    caption: 'Modular 100–120 sq ft island layout engineered for luxury Dubai malls & promenades.',
+  outdoor: {
+    src: 'assets/images/kiosk-outdoor.jpg',
+    alt: 'JAB JAB official outdoor beachfront kiosk in Dubai',
+    caption: 'Modular 100–120 sq ft outdoor beachfront kiosk with self-ordering totem & digital menu boards.',
   },
 };
 

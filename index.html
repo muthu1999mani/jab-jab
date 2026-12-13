@@ -44,33 +44,43 @@
   <!-- Scroll Progress Indicator -->
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
-  <!-- Top Announcement Bar -->
-  <div class="topbar">
-    <span>Coming Soon in Dubai</span>
-    <span class="topbar__dot" aria-hidden="true">✦</span>
-    <span>No Added Sugar*</span>
-    <span class="topbar__dot" aria-hidden="true">✦</span>
-    <span>Naturally Sweetened with Stevia</span>
-  </div>
-
-  <!-- Sticky Header -->
+  <!-- 3-Zone Editorial Forest Green Header -->
   <header class="header" id="site-header">
     <div class="container nav">
-      <a href="#top" class="nav__brand" aria-label="JAB JAB Home">
-        <img src="assets/images/logo-green.png" alt="JAB JAB — Juices, Coffees &amp; Shakes">
-      </a>
-
-      <nav aria-label="Primary Navigation">
+      <!-- Left: Navigation Links -->
+      <nav aria-label="Primary Navigation" class="nav__left">
         <ul class="nav__links" id="nav-links">
-          <li><a href="#top" data-nav="top">Home</a></li>
           <li><a href="#about" data-nav="about">About Us</a></li>
-          <li><a href="#menu" data-nav="menu">Our Menu</a></li>
+          <li><a href="#signature" data-nav="signature">Signature</a></li>
+          <li><a href="#menu" data-nav="menu">Menu</a></li>
           <li><a href="#concept" data-nav="concept">Our Concept</a></li>
-          <li><a href="#philosophy" data-nav="philosophy">Philosophy</a></li>
           <li><a href="#locations" data-nav="locations">Locations</a></li>
-          <li><a href="#enquiries" class="btn btn--forest nav__cta">Business Enquiries</a></li>
+          <li class="nav__mobile-cta">
+            <a href="#enquiries" class="split-pill split-pill--gold">
+              <span class="split-pill__label">Business Enquiries</span>
+              <span class="split-pill__circle" aria-hidden="true">›</span>
+            </a>
+          </li>
         </ul>
       </nav>
+
+      <!-- Center: Flagship Wordmark -->
+      <a href="#top" class="nav__brand" aria-label="JAB JAB Home">
+        <img src="assets/images/logo-white.png" alt="JAB JAB — Juices, Coffees &amp; Shakes">
+      </a>
+
+      <!-- Right: Split-Pill CTA + Champagne Gold Social Circles -->
+      <div class="nav__right">
+        <a href="#enquiries" class="split-pill split-pill--ivory nav__cta-desktop">
+          <span class="split-pill__label">Business Enquiries</span>
+          <span class="split-pill__circle" aria-hidden="true">›</span>
+        </a>
+        <div class="social-circles" aria-label="Social Media">
+          <a href="#enquiries" class="social-circle" aria-label="JAB JAB Instagram">IG</a>
+          <a href="#enquiries" class="social-circle" aria-label="JAB JAB TikTok">TT</a>
+          <a href="#enquiries" class="social-circle" aria-label="JAB JAB LinkedIn">IN</a>
+        </div>
+      </div>
 
       <button type="button" class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation menu"
         aria-expanded="false">
@@ -82,390 +92,365 @@
   </header>
 
   <main id="top">
-    <!-- Cinematic Hero Section -->
+    <!-- Sticky Forest Green Hero + Curtain-Scroll Wave Notch -->
     <section class="hero">
       <div class="hero__media">
         <img src="assets/images/hero-beverages.jpg" fetchpriority="high"
           alt="JAB JAB cold-pressed green juice, iced latte, and ceremonial matcha on travertine stone">
         <div class="hero__overlay"></div>
-        <div class="hero__vignette" aria-hidden="true"></div>
       </div>
 
-      <div class="container hero__grid">
-        <div class="hero__content">
-          <div class="hero__badge">
-            <span class="hero__badge-dot" aria-hidden="true"></span>
-            No Added Sugar* &nbsp;·&nbsp; Naturally Sweetened with Stevia
-          </div>
-          <h1 class="hero__title">
-            The Art of
-            <span>Natural Indulgence.</span>
-          </h1>
-          <p class="hero__desc">
-            Freshly crafted cold-pressed juices, specialty iced coffees, signature shakes, ceremonial matcha, and
-            wellness shots—designed for modern UAE lifestyles without refined sugar.
-          </p>
-          <div class="hero__actions">
-            <a href="#menu" class="btn btn--gold">Explore 25 Beverages</a>
-            <a href="#concept" class="btn btn--outline-light">Our Kiosk Concept</a>
-          </div>
-          <p class="hero__note">
-            *No added sugar — we use natural ingredients and stevia-based sweetening where needed.
-          </p>
+      <div class="container hero__center">
+        <div class="hero__badge">
+          <span class="hero__badge-dot" aria-hidden="true"></span>
+          Coming Soon in Dubai &nbsp;·&nbsp; No Added Sugar*
         </div>
-
-        <aside class="hero__highlight" aria-label="Brand Highlights">
-          <div class="hero-card">
-            <span class="hero-card__eyebrow">Dubai Debut · 2026</span>
-            <p class="hero-card__quote">“Botanical purity meets Dubai café culture—crafted fresh in 2–4 minutes.”</p>
-            <div class="hero-card__stats">
-              <div>
-                <strong>25</strong>
-                <span>Curated Drinks</span>
-              </div>
-              <div>
-                <strong>5</strong>
-                <span>Collections</span>
-              </div>
-              <div>
-                <strong>0g</strong>
-                <span>Refined Sugar*</span>
-              </div>
-            </div>
-          </div>
-        </aside>
-      </div>
-
-      <a href="#about" class="hero__scroll" aria-label="Scroll to explore">
-        <span>Scroll</span>
-        <span class="hero__scroll-line" aria-hidden="true"></span>
-      </a>
-    </section>
-
-    <!-- Editorial Botanical Marquee -->
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee__track">
-        <span>The Art of Natural Indulgence</span>
-        <span>✦</span>
-        <span>Cold-Pressed Juices</span>
-        <span>✦</span>
-        <span>Specialty Iced Coffees</span>
-        <span>✦</span>
-        <span>Signature Shakes</span>
-        <span>✦</span>
-        <span>Ceremonial Matcha</span>
-        <span>✦</span>
-        <span>Wellness Shots</span>
-        <span>✦</span>
-        <span>No Added Sugar*</span>
-        <span>✦</span>
-        <span>Coming Soon in Dubai</span>
-        <span>✦</span>
-        <span>The Art of Natural Indulgence</span>
-        <span>✦</span>
-        <span>Cold-Pressed Juices</span>
-        <span>✦</span>
-        <span>Specialty Iced Coffees</span>
-        <span>✦</span>
-        <span>Signature Shakes</span>
-        <span>✦</span>
-        <span>Ceremonial Matcha</span>
-        <span>✦</span>
-        <span>Wellness Shots</span>
-        <span>✦</span>
-        <span>No Added Sugar*</span>
-        <span>✦</span>
-        <span>Coming Soon in Dubai</span>
-        <span>✦</span>
-      </div>
-    </div>
-
-    <!-- Brand Pillars Strip -->
-    <section class="pillars" aria-label="Brand Pillars">
-      <div class="container pillars__grid" data-reveal>
-        <div class="pillar-item">
-          <div class="pillar-item__icon" aria-hidden="true">✦</div>
-          <div>
-            <h3>100% Natural Focus</h3>
-            <p>Fresh fruits, botanicals &amp; specialty beans</p>
-          </div>
-        </div>
-        <div class="pillar-item">
-          <div class="pillar-item__icon" aria-hidden="true">❖</div>
-          <div>
-            <h3>No Added Sugar*</h3>
-            <p>Naturally sweetened with stevia</p>
-          </div>
-        </div>
-        <div class="pillar-item">
-          <div class="pillar-item__icon" aria-hidden="true">❋</div>
-          <div>
-            <h3>25 Crafted Drinks</h3>
-            <p>Across 5 signature beverage collections</p>
-          </div>
-        </div>
-        <div class="pillar-item">
-          <div class="pillar-item__icon" aria-hidden="true">◈</div>
-          <div>
-            <h3>Dubai Launch</h3>
-            <p>Premium indoor &amp; outdoor kiosks</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About Us & Philosophy -->
-    <section class="section-pad" id="about">
-      <div class="container about-grid">
-        <div class="about-media" data-reveal>
-          <div class="about-media__frame">
-            <img src="assets/images/matcha-wellness.jpg" loading="lazy"
-              alt="Layered strawberry matcha latte and golden turmeric ginger wellness shot">
-          </div>
-          <div class="about-media__card">
-            <strong>Zero Refined Sugar</strong>
-            <span>Thoughtfully crafted with stevia-based sweetening where needed.</span>
-          </div>
-        </div>
-
-        <div id="philosophy" data-reveal>
-          <span class="eyebrow">About Us &amp; Philosophy</span>
-          <h2 class="section-title">Freshly prepared. Better for your lifestyle.</h2>
-          <p class="section-lead" style="margin-top: 18px;">
-            Beginning in Dubai, JAB JAB is built to redefine everyday indulgence—bringing together cold-pressed
-            nutrition, barista-grade coffee, ceremonial Japanese matcha, and creamy shakes in one elevated botanical
-            experience.
-          </p>
-
-          <div class="philosophy-list">
-            <div class="philosophy-chip">
-              <span class="philosophy-chip__num">01</span>
-              <strong>Fresh Ingredients</strong>
-              <span>Carefully sourced produce, real fruit purées, and whole botanicals.</span>
-            </div>
-            <div class="philosophy-chip">
-              <span class="philosophy-chip__num">02</span>
-              <strong>No-Added-Sugar Motive</strong>
-              <span>Formulated without refined sugar, keeping natural goodness intact.</span>
-            </div>
-            <div class="philosophy-chip">
-              <span class="philosophy-chip__num">03</span>
-              <strong>Consistent Quality</strong>
-              <span>Standardised recipes and strict UAE food-safety hygiene protocols.</span>
-            </div>
-            <div class="philosophy-chip">
-              <span class="philosophy-chip__num">04</span>
-              <strong>Made to Order</strong>
-              <span>Fast 2–4 minute preparation using commercial cold-press &amp; espresso gear.</span>
-            </div>
-          </div>
-
-          <a href="#menu" class="btn btn--forest">View All 25 Beverages</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Interactive 5-Category Menu Showcase -->
-    <section class="section-pad menu-section" id="menu">
-      <div class="container">
-        <div class="menu-header" data-reveal>
-          <div>
-            <span class="eyebrow">Our Menu</span>
-            <h2 class="section-title">Five Signature Collections</h2>
-          </div>
-          <p class="section-lead">
-            Explore our complete 25-beverage lineup. Select a collection or click any beverage card to inspect tasting
-            notes, serving size, and AED pricing.
-          </p>
-        </div>
-
-        <div class="menu-controls" data-reveal>
-          <div class="menu-tabs" id="menu-tabs" role="tablist" aria-label="Beverage Categories"></div>
-          <div class="menu-search">
-            <label for="menu-search-input" class="sr-only">Search beverages</label>
-            <input type="search" id="menu-search-input" placeholder="Search flavour (e.g. Matcha, Pistachio)..."
-              autocomplete="off">
-          </div>
-        </div>
-
-        <div class="menu-category-bar">
-          <h3 id="menu-bar-title">Cold-Pressed Juices</h3>
-          <div class="menu-category-meta" id="menu-bar-meta"></div>
-        </div>
-
-        <div class="menu-grid" id="menu-grid"></div>
-
-        <p class="menu-disclaimer">
-          *No added sugar — we use natural ingredients and stevia-based sweetening where needed. Serving sizes for
-          Signature Shakes &amp; Signature Matcha are indicative pending final cup confirmation.
+        <h1 class="hero__title">
+          The Art of
+          <span>Natural Indulgence.</span>
+        </h1>
+        <p class="hero__desc">
+          Freshly crafted cold-pressed juices, specialty iced coffees, signature shakes, ceremonial matcha, and wellness
+          shots—naturally sweetened with stevia where needed.
         </p>
+        <div class="hero__actions">
+          <a href="#menu" class="split-pill split-pill--ivory split-pill--lg">
+            <span class="split-pill__label">Discover Our Menu</span>
+            <span class="split-pill__circle" aria-hidden="true">›</span>
+          </a>
+          <a href="#concept" class="split-pill split-pill--ghost split-pill--lg">
+            <span class="split-pill__label">Our Kiosk Concept</span>
+            <span class="split-pill__circle" aria-hidden="true">›</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Organic Wave-Notch Transition -->
+      <div class="hero__wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 96" preserveAspectRatio="none">
+          <path d="M0,96 L0,72 C460,72 580,72 645,36 C685,14 712,6 720,6 C728,6 755,14 795,36 C860,72 980,72 1440,72 L1440,96 Z"
+            fill="#f7f2e8" />
+        </svg>
+        <a href="#signature" class="hero__wave-btn" aria-label="Scroll to Signature Collection">↓</a>
       </div>
     </section>
 
-    <!-- Kiosk Concept Showcase -->
-    <section class="section-pad concept-section" id="concept">
-      <div class="container concept-grid">
-        <div class="concept-visual-wrap" data-reveal>
-          <div class="concept-switcher" role="tablist" aria-label="Kiosk Concept Views">
-            <button type="button" class="concept-switch is-active" data-kiosk="storefront" role="tab"
-              aria-selected="true">Signature Storefront</button>
-            <button type="button" class="concept-switch" data-kiosk="outdoor" role="tab" aria-selected="false">Outdoor Kiosk</button>
-          </div>
-          <div class="concept-visual">
-            <img id="concept-img" src="assets/images/kiosk-storefront.jpg" loading="lazy"
-              alt="JAB JAB official botanical beverage kiosk storefront">
-            <div class="concept-visual__caption" id="concept-caption">
-              Forest green fluted timber, travertine stone counter &amp; champagne gold trim.
-            </div>
-          </div>
-        </div>
-
-        <div data-reveal>
-          <span class="eyebrow eyebrow--light">Our Concept</span>
-          <h2 class="section-title section-title--light">Botanical Kiosk Architecture</h2>
-          <p class="section-lead section-lead--light" style="margin-top: 16px;">
-            Engineered for high-footfall malls, beachfront promenades, and lifestyle districts across the UAE. Forest
-            green fluted wood, warm travertine counters, and champagne gold illumination create an unmistakable
-            destination.
-          </p>
-
-          <div class="concept-specs">
-            <div class="spec-box">
-              <strong>100 – 120 sq ft</strong>
-              <span>Compact modular footprint (10–12 ft × 8–10 ft)</span>
-            </div>
-            <div class="spec-box">
-              <strong>Indoor &amp; Outdoor</strong>
-              <span>Adaptable for luxury malls &amp; coastal walkways</span>
-            </div>
-            <div class="spec-box">
-              <strong>Self-Ordering + POS</strong>
-              <span>Digital menu boards &amp; touchscreen ordering</span>
-            </div>
-            <div class="spec-box">
-              <strong>2 – 4 Mins</strong>
-              <span>Streamlined two-person service workflow</span>
-            </div>
-          </div>
-
-          <a href="#enquiries" class="btn btn--gold">Explore Leasing &amp; Partnerships</a>
+    <!-- Curtain Wrapper (Slides smoothly over sticky hero) -->
+    <div class="curtain">
+      <!-- Editorial Botanical Marquee (Kept) -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>The Art of Natural Indulgence</span>
+          <span>✦</span>
+          <span>Cold-Pressed Juices</span>
+          <span>✦</span>
+          <span>Specialty Iced Coffees</span>
+          <span>✦</span>
+          <span>Signature Shakes</span>
+          <span>✦</span>
+          <span>Ceremonial Matcha</span>
+          <span>✦</span>
+          <span>Wellness Shots</span>
+          <span>✦</span>
+          <span>No Added Sugar*</span>
+          <span>✦</span>
+          <span>Coming Soon in Dubai</span>
+          <span>✦</span>
+          <span>The Art of Natural Indulgence</span>
+          <span>✦</span>
+          <span>Cold-Pressed Juices</span>
+          <span>✦</span>
+          <span>Specialty Iced Coffees</span>
+          <span>✦</span>
+          <span>Signature Shakes</span>
+          <span>✦</span>
+          <span>Ceremonial Matcha</span>
+          <span>✦</span>
+          <span>Wellness Shots</span>
+          <span>✦</span>
+          <span>No Added Sugar*</span>
+          <span>✦</span>
+          <span>Coming Soon in Dubai</span>
+          <span>✦</span>
         </div>
       </div>
-    </section>
 
-    <!-- Locations (Coming Soon in Dubai) & Business / Contact Enquiries -->
-    <section class="section-pad" id="locations">
-      <div class="container split-panels">
-        <!-- Locations Panel -->
-        <div class="panel" data-reveal>
-          <span class="eyebrow">Locations</span>
-          <h2 class="section-title" style="font-size: clamp(1.9rem, 3vw, 2.5rem);">Coming Soon in Dubai</h2>
-          <p class="section-lead" style="margin-top: 12px;">
-            We are preparing our inaugural Dubai launch before expanding across the UAE. Our locations directory will
-            update live as each outlet is unveiled.
-          </p>
+      <!-- Signature Five — 3D Flip-Card Peek Carousel (Rounded-Bottom White Island) -->
+      <section class="famous-section" id="signature">
+        <div class="container">
+          <div class="famous-header" data-reveal>
+            <span class="eyebrow">Signature Five</span>
+            <h2 class="section-title">Crafted to Be Remembered</h2>
+            <p class="section-lead">
+              One iconic creation from each of our five collections. Flip any card to discover its tasting notes and
+              zero-refined-sugar craft.
+            </p>
+          </div>
 
-          <div class="location-list" id="locations-list"></div>
+          <div class="famous-track" id="famous-track" data-reveal></div>
 
-          <a href="#enquiries" class="btn btn--outline-dark">Register for Launch Updates</a>
+          <div class="famous-controls">
+            <div class="famous-dots" id="famous-dots" aria-label="Signature carousel indicators"></div>
+            <a href="#menu" class="split-pill split-pill--forest">
+              <span class="split-pill__label">Explore All 25 Drinks</span>
+              <span class="split-pill__circle" aria-hidden="true">›</span>
+            </a>
+          </div>
         </div>
+      </section>
 
-        <!-- Business & Contact Enquiries Panel -->
-        <div class="panel panel--dark" id="enquiries" data-reveal>
-          <span class="eyebrow eyebrow--light">Business Enquiries &amp; Contact</span>
-          <h2 class="section-title section-title--light" style="font-size: clamp(1.9rem, 3vw, 2.5rem);">Let’s Grow
-            Together</h2>
-          <p class="section-lead section-lead--light" style="margin-top: 12px;">
-            Interested in retail leasing, mall or beachfront partnerships, or general brand enquiries? Reach out to the
-            JAB JAB team.
-          </p>
+      <!-- Arch-Inset Craftsmanship & Philosophy Banner (Gong Cha Origin-Card Pattern) -->
+      <section class="section-pad origin-section" id="about">
+        <div class="container">
+          <div class="origin-banner" data-reveal>
+            <div class="origin-banner__content" id="philosophy">
+              <span class="eyebrow eyebrow--light">About Us &amp; Philosophy</span>
+              <h2 class="section-title section-title--light">Freshly Prepared. Zero Refined Sugar.</h2>
+              <p class="section-lead section-lead--light">
+                Beginning in Dubai, JAB JAB brings together cold-pressed nutrition, barista-grade coffee, ceremonial
+                Japanese matcha, and creamy shakes—naturally sweetened with stevia where needed.
+              </p>
+            </div>
 
-          <form class="enquiry-form" id="enquiry-form">
-            <div class="form-row">
-              <div class="field">
-                <label for="full-name">Full Name</label>
-                <input id="full-name" type="text" placeholder="Your name" required>
+            <div class="origin-banner__arch">
+              <img src="assets/images/matcha-wellness.jpg" loading="lazy"
+                alt="Layered strawberry matcha latte and golden turmeric ginger wellness shot">
+            </div>
+
+            <div class="origin-pillars">
+              <div class="origin-pillar">
+                <span>01</span>
+                <strong>Fresh Ingredients</strong>
+                <p>Whole botanicals, real fruit purées &amp; specialty beans.</p>
               </div>
-              <div class="field">
-                <label for="email">Email Address</label>
-                <input id="email" type="email" placeholder="you@company.com" required>
+              <div class="origin-pillar">
+                <span>02</span>
+                <strong>Stevia-Sweetened*</strong>
+                <p>Zero refined sugar in every handcrafted recipe.</p>
+              </div>
+              <div class="origin-pillar">
+                <span>03</span>
+                <strong>Made in 2–4 Mins</strong>
+                <p>Precision cold-press &amp; espresso workflow.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive 5-Category Menu Showcase + Product Popup (Kept) -->
+      <section class="section-pad menu-section" id="menu">
+        <div class="container">
+          <div class="menu-header" data-reveal>
+            <div>
+              <span class="eyebrow">Our Menu</span>
+              <h2 class="section-title">Five Signature Collections</h2>
+            </div>
+            <p class="section-lead">
+              Explore our complete 25-beverage lineup. Select a collection or click any beverage card to open its
+              quick-view tasting popup.
+            </p>
+          </div>
+
+          <div class="menu-controls" data-reveal>
+            <div class="menu-tabs" id="menu-tabs" role="tablist" aria-label="Beverage Categories"></div>
+            <div class="menu-search">
+              <label for="menu-search-input" class="sr-only">Search beverages</label>
+              <input type="search" id="menu-search-input" placeholder="Search flavour (e.g. Matcha, Pistachio)..."
+                autocomplete="off">
+            </div>
+          </div>
+
+          <div class="menu-category-bar">
+            <h3 id="menu-bar-title">Cold-Pressed Juices</h3>
+            <div class="menu-category-meta" id="menu-bar-meta"></div>
+          </div>
+
+          <div class="menu-grid" id="menu-grid"></div>
+
+          <p class="menu-disclaimer">
+            *No added sugar — we use natural ingredients and stevia-based sweetening where needed. Serving sizes for
+            Signature Shakes &amp; Signature Matcha are indicative pending final cup confirmation.
+          </p>
+        </div>
+      </section>
+
+      <!-- Our Concept Showcase (Kept with PDF Page 10 Outdoor Kiosk) -->
+      <section class="section-pad concept-section" id="concept">
+        <div class="container concept-grid">
+          <div class="concept-visual-wrap" data-reveal>
+            <div class="concept-switcher" role="tablist" aria-label="Kiosk Concept Views">
+              <button type="button" class="concept-switch is-active" data-kiosk="storefront" role="tab"
+                aria-selected="true">Signature Storefront</button>
+              <button type="button" class="concept-switch" data-kiosk="outdoor" role="tab"
+                aria-selected="false">Outdoor Kiosk</button>
+            </div>
+            <div class="concept-visual">
+              <img id="concept-img" src="assets/images/kiosk-storefront.jpg" loading="lazy"
+                alt="JAB JAB official botanical beverage kiosk storefront">
+              <div class="concept-visual__caption" id="concept-caption">
+                Forest green fluted timber, travertine stone counter &amp; champagne gold trim.
+              </div>
+            </div>
+          </div>
+
+          <div data-reveal>
+            <span class="eyebrow eyebrow--light">Our Concept</span>
+            <h2 class="section-title section-title--light">Botanical Kiosk Architecture</h2>
+            <p class="section-lead section-lead--light" style="margin-top: 16px;">
+              Engineered for high-footfall malls, beachfront promenades, and lifestyle districts across the UAE. Forest
+              green fluted wood, warm travertine counters, and champagne gold illumination create an unmistakable
+              destination.
+            </p>
+
+            <div class="concept-specs">
+              <div class="spec-box">
+                <strong>100 – 120 sq ft</strong>
+                <span>Compact modular footprint (10–12 ft × 8–10 ft)</span>
+              </div>
+              <div class="spec-box">
+                <strong>Indoor &amp; Outdoor</strong>
+                <span>Adaptable for luxury malls &amp; coastal walkways</span>
+              </div>
+              <div class="spec-box">
+                <strong>Self-Ordering + POS</strong>
+                <span>Digital menu boards &amp; touchscreen ordering</span>
+              </div>
+              <div class="spec-box">
+                <strong>2 – 4 Mins</strong>
+                <span>Streamlined two-person service workflow</span>
               </div>
             </div>
 
-            <div class="field">
-              <label for="enquiry-type">Enquiry Type</label>
-              <select id="enquiry-type" required>
-                <option value="">Select an option</option>
-                <option value="leasing">Mall / Destination Leasing Opportunity</option>
-                <option value="partnership">Business Collaboration / Expansion</option>
-                <option value="general">General &amp; Customer Enquiry</option>
-              </select>
-            </div>
-
-            <div class="field">
-              <label for="message">Message</label>
-              <textarea id="message" rows="3" placeholder="Tell us about your location, destination, or enquiry..."
-                required></textarea>
-            </div>
-
-            <button type="submit" class="btn btn--gold">Send Enquiry</button>
-            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
-          </form>
+            <a href="#enquiries" class="split-pill split-pill--gold">
+              <span class="split-pill__label">Explore Leasing &amp; Partnerships</span>
+              <span class="split-pill__circle" aria-hidden="true">›</span>
+            </a>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
+
+      <!-- Locations & Business Enquiries (Kept) -->
+      <section class="section-pad" id="locations">
+        <div class="container split-panels">
+          <div class="panel" data-reveal>
+            <span class="eyebrow">Locations</span>
+            <h2 class="section-title" style="font-size: clamp(1.9rem, 3vw, 2.5rem);">Coming Soon in Dubai</h2>
+            <p class="section-lead" style="margin-top: 12px;">
+              We are preparing our inaugural Dubai launch before expanding across the UAE. Our locations directory will
+              update live as each outlet is unveiled.
+            </p>
+
+            <div class="location-list" id="locations-list"></div>
+
+            <a href="#enquiries" class="split-pill split-pill--forest">
+              <span class="split-pill__label">Register for Launch Updates</span>
+              <span class="split-pill__circle" aria-hidden="true">›</span>
+            </a>
+          </div>
+
+          <div class="panel panel--dark" id="enquiries" data-reveal>
+            <span class="eyebrow eyebrow--light">Business Enquiries &amp; Contact</span>
+            <h2 class="section-title section-title--light" style="font-size: clamp(1.9rem, 3vw, 2.5rem);">Let’s Grow
+              Together</h2>
+            <p class="section-lead section-lead--light" style="margin-top: 12px;">
+              Interested in retail leasing, mall or beachfront partnerships, or general brand enquiries? Reach out to
+              the JAB JAB team.
+            </p>
+
+            <form class="enquiry-form" id="enquiry-form">
+              <div class="form-row">
+                <div class="field">
+                  <label for="full-name">Full Name</label>
+                  <input id="full-name" type="text" placeholder="Your name" required>
+                </div>
+                <div class="field">
+                  <label for="email">Email Address</label>
+                  <input id="email" type="email" placeholder="you@company.com" required>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="enquiry-type">Enquiry Type</label>
+                <select id="enquiry-type" required>
+                  <option value="">Select an option</option>
+                  <option value="leasing">Mall / Destination Leasing Opportunity</option>
+                  <option value="partnership">Business Collaboration / Expansion</option>
+                  <option value="general">General &amp; Customer Enquiry</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" rows="3" placeholder="Tell us about your location, destination, or enquiry..."
+                  required></textarea>
+              </div>
+
+              <button type="submit" class="split-pill split-pill--gold">
+                <span class="split-pill__label">Send Enquiry</span>
+                <span class="split-pill__circle" aria-hidden="true">›</span>
+              </button>
+              <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Monumental Rounded-Top Forest Green Footer -->
+      <footer class="footer">
+        <div class="container">
+          <div class="footer-hero">
+            <img src="assets/images/logo-white.png" alt="JAB JAB" class="footer__logo">
+            <p class="footer__tagline">THE ART OF NATURAL INDULGENCE.</p>
+          </div>
+
+          <div class="footer-grid">
+            <div>
+              <h4>Explore</h4>
+              <ul>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#signature">Signature Five</a></li>
+                <li><a href="#menu">Our Menu</a></li>
+                <li><a href="#concept">Our Concept</a></li>
+              </ul>
+            </div>
+
+            <div>
+              <h4>Expansion</h4>
+              <ul>
+                <li><a href="#locations">Dubai Launch</a></li>
+                <li><a href="#enquiries">Leasing Opportunities</a></li>
+                <li><a href="#enquiries">Business Partnerships</a></li>
+                <li><a href="#enquiries">Contact Us</a></li>
+              </ul>
+            </div>
+
+            <div>
+              <h4>Connect</h4>
+              <ul>
+                <li>Dubai, United Arab Emirates</li>
+                <li><a href="mailto:hello@jabjab.ae">hello@jabjab.ae</a></li>
+                <li>
+                  <div class="social-circles" style="margin-top: 6px;">
+                    <a href="#enquiries" class="social-circle" aria-label="Instagram">IG</a>
+                    <a href="#enquiries" class="social-circle" aria-label="TikTok">TT</a>
+                    <a href="#enquiries" class="social-circle" aria-label="LinkedIn">IN</a>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <span>© 2026 JAB JAB. All rights reserved.</span>
+            <span>*No added sugar — naturally sweetened with stevia where needed.</span>
+          </div>
+        </div>
+      </footer>
+    </div>
   </main>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <img src="assets/images/logo-white.png" alt="JAB JAB" class="footer__logo">
-          <p style="max-width: 34ch; font-size: 0.88rem;">
-            THE ART OF NATURAL INDULGENCE. Freshly crafted juices, specialty iced coffees, signature shakes, ceremonial
-            matcha &amp; wellness shots.
-          </p>
-        </div>
-
-        <div>
-          <h4>Explore</h4>
-          <ul>
-            <li><a href="#about">About Us</a></li>
-            <li><a href="#menu">Our Menu</a></li>
-            <li><a href="#concept">Our Concept</a></li>
-            <li><a href="#philosophy">Our Philosophy</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h4>Expansion</h4>
-          <ul>
-            <li><a href="#locations">Dubai Launch</a></li>
-            <li><a href="#enquiries">Leasing Opportunities</a></li>
-            <li><a href="#enquiries">Business Partnerships</a></li>
-            <li><a href="#enquiries">Contact Us</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h4>Connect</h4>
-          <ul>
-            <li>Dubai, United Arab Emirates</li>
-            <li><a href="mailto:hello@jabjab.ae">hello@jabjab.ae</a></li>
-            <li>Instagram · TikTok · LinkedIn</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <span>© 2026 JAB JAB. All rights reserved.</span>
-        <span>*No added sugar — naturally sweetened with stevia where needed.</span>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Beverage Quick-View Modal -->
+  <!-- Beverage Quick-View Modal (Product Popup Kept) -->
   <div class="drink-modal" id="drink-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
     <div class="drink-modal__backdrop" data-close-modal></div>
     <div class="drink-modal__dialog">
@@ -485,7 +470,10 @@
         <div class="drink-card__tags" id="modal-tags"></div>
         <p class="drink-modal__note">*Prepared fresh to order without refined sugar—naturally sweetened with stevia
           where needed.</p>
-        <a href="#enquiries" class="btn btn--forest" data-close-modal>Inquire for Events &amp; Kiosks</a>
+        <a href="#enquiries" class="split-pill split-pill--forest" data-close-modal>
+          <span class="split-pill__label">Inquire for Events &amp; Kiosks</span>
+          <span class="split-pill__circle" aria-hidden="true">›</span>
+        </a>
       </div>
     </div>
   </div>

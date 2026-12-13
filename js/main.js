@@ -15,13 +15,48 @@ const KIOSK_VIEWS = {
 
 document.addEventListener('DOMContentLoaded', () => {
   initMobileNav();
+  initCleanHashNavigation();
   initScrollUI();
+  initSignatureFive();
   initMenuShowcase();
   initKioskSwitcher();
   initLocations();
   initEnquiryForm();
   initDrinkModal();
 });
+
+function initCleanHashNavigation() {
+  if (window.location.hash) {
+    const initialTarget = document.querySelector(window.location.hash);
+    if (initialTarget) {
+      setTimeout(() => initialTarget.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50);
+    }
+    history.replaceState(null, '', window.location.pathname + window.location.search);
+  }
+
+  document.addEventListener('click', (e) => {
+    const link = e.target.closest('a[href^="#"]');
+    if (!link) return;
+
+    const hash = link.getAttribute('href');
+    if (!hash || hash === '#') return;
+
+    e.preventDefault();
+
+    if (hash === '#top') {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } else {
+      const target = document.querySelector(hash);
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    if (window.location.hash) {
+      history.replaceState(null, '', window.location.pathname + window.location.search);
+    }
+  });
+}
 
 function initMobileNav() {
   const toggle = document.getElementById('nav-toggle');
@@ -46,7 +81,7 @@ function initScrollUI() {
   const header = document.getElementById('site-header');
   const backToTop = document.getElementById('back-to-top');
   const navLinks = document.querySelectorAll('.nav__links a[data-nav]');
-  const sections = ['top', 'about', 'menu', 'concept', 'philosophy', 'locations']
+  const sections = ['about', 'signature', 'menu', 'concept', 'locations']
     .map((id) => document.getElementById(id))
     .filter(Boolean);
 
@@ -59,10 +94,9 @@ function initScrollUI() {
     if (header) header.classList.toggle('is-scrolled', scrollTop > 24);
     if (backToTop) backToTop.classList.toggle('is-visible', scrollTop > 520);
 
-    let currentId = 'top';
+    let currentId = '';
     for (const sec of sections) {
-      const top = sec.getBoundingClientRect().top;
-      if (top <= 140) currentId = sec.id;
+      if (sec.getBoundingClientRect().top <= 160) currentId = sec.id;
     }
     navLinks.forEach((a) => {
       a.classList.toggle('is-active', a.dataset.nav === currentId);
@@ -95,6 +129,98 @@ function initScrollUI() {
   } else {
     reveals.forEach((el) => el.classList.add('is-visible'));
   }
+}
+
+function initSignatureFive() {
+  const track = document.getElementById('famous-track');
+  const dots = document.getElementById('famous-dots');
+  if (!track || !dots) return;
+
+  // Pick 1 iconic signature drink from each of the 5 categories
+  const featuredPicks = MENU_CATEGORIES.map((cat) => {
+    const item = cat.items[1] || cat.items[0];
+    return { ...item, categoryName: cat.name };
+  });
+
+  track.innerHTML = featuredPicks
+    .map(
+      (item, idx) => `
+      <article class="flip-card" data-flip-index="${idx}">
+        <div class="flip-card__inner">
+          <div class="flip-card__face flip-card__front">
+            <button type="button" class="flip-card__toggle" aria-label="Flip ${item.name} card">↺</button>
+            <img src="${item.image}" alt="${item.name} — JAB JAB" class="flip-card__img" style="filter: ${item.imageFilter};" loading="lazy">
+            <div class="flip-card__caption">
+              <span class="flip-card__cat">${item.categoryName}</span>
+              <h3>${item.name}</h3>
+            </div>
+          </div>
+
+          <div class="flip-card__face flip-card__back">
+            <button type="button" class="flip-card__toggle" aria-label="Flip ${item.name} back">↺</button>
+            <div>
+              <span class="flip-card__cat" style="color: var(--color-gold-300);">${item.categoryName}</span>
+              <h4>${item.name}</h4>
+            </div>
+            <p>${item.description}</p>
+            <div>
+              <div class="flip-card__meta">
+                <span>${item.price}</span>
+                <span>${item.serving}</span>
+              </div>
+              <button type="button" class="split-pill split-pill--gold" data-open-featured="${idx}" style="margin-top: 14px; width: 100%; justify-content: center;">
+                <span class="split-pill__label" style="height: 38px; padding: 0 16px;">Quick View</span>
+                <span class="split-pill__circle" style="width: 38px; height: 38px;" aria-hidden="true">›</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </article>
+    `
+    )
+    .join('');
+
+  dots.innerHTML = featuredPicks
+    .map(
+      (_, idx) =>
+        `<button type="button" class="famous-dot ${idx === 0 ? 'is-active' : ''}" data-dot="${idx}" aria-label="Highlight card ${idx + 1}"></button>`
+    )
+    .join('');
+
+  const setActiveDot = (activeIdx) => {
+    dots.querySelectorAll('.famous-dot').forEach((d, i) => {
+      d.classList.toggle('is-active', i === activeIdx);
+    });
+  };
+
+  track.querySelectorAll('.flip-card').forEach((card, idx) => {
+    card.querySelectorAll('.flip-card__toggle').forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        card.classList.toggle('is-flipped');
+        setActiveDot(idx);
+      });
+    });
+
+    const quickBtn = card.querySelector('[data-open-featured]');
+    if (quickBtn) {
+      quickBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        openDrinkModal(featuredPicks[idx]);
+      });
+    }
+  });
+
+  dots.querySelectorAll('.famous-dot').forEach((dot) => {
+    dot.addEventListener('click', () => {
+      const idx = Number(dot.dataset.dot);
+      setActiveDot(idx);
+      const targetCard = track.querySelector(`[data-flip-index="${idx}"]`);
+      if (targetCard) {
+        targetCard.classList.toggle('is-flipped');
+      }
+    });
+  });
 }
 
 function initMenuShowcase() {

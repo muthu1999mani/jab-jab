@@ -246,6 +246,12 @@ h3,
   transition: transform 0.28s var(--ease-out), background 0.25s ease;
 }
 
+.social-circle svg {
+  width: 17px;
+  height: 17px;
+  display: block;
+}
+
 .social-circle:hover {
   transform: translateY(-4px);
   background: var(--color-ivory-50);
@@ -367,7 +373,7 @@ h3,
 }
 
 /* ==========================================================================
-   Sticky Forest Green Hero + Wave-Notch Curtain Transition
+   Sticky Forest Green Hero + Flanking Cups + Wave-Notch Curtain Transition
    ========================================================================== */
 .hero {
   position: sticky;
@@ -381,41 +387,67 @@ h3,
   padding-bottom: 84px;
 }
 
-.hero__media {
+.hero__glow {
   position: absolute;
   inset: 0;
+  background: radial-gradient(circle at 50% 42%, rgba(35, 80, 58, 0.72) 0%, rgba(17, 48, 34, 0.96) 60%, #0b2217 100%);
+  pointer-events: none;
 }
 
-.hero__media img {
+.hero__cup {
+  position: absolute;
+  bottom: -24px;
+  width: clamp(270px, 28vw, 440px);
+  aspect-ratio: 3 / 4;
+  z-index: 1;
+  pointer-events: none;
+  -webkit-mask-image: radial-gradient(ellipse 46% 52% at 50% 44%, #000 46%, rgba(0, 0, 0, 0.45) 66%, transparent 86%);
+  mask-image: radial-gradient(ellipse 46% 52% at 50% 44%, #000 46%, rgba(0, 0, 0, 0.45) 66%, transparent 86%);
+}
+
+.hero__cup img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center;
-  opacity: 0.38;
-  animation: heroKenBurns 22s ease-in-out infinite alternate;
+  object-position: center 45%;
+  filter: drop-shadow(0 24px 48px rgba(0, 0, 0, 0.45));
 }
 
-@keyframes heroKenBurns {
+.hero__cup--left {
+  left: clamp(-38px, 1vw, 24px);
+  transform: rotate(7deg);
+  animation: floatLeft 7s ease-in-out infinite alternate;
+}
+
+.hero__cup--right {
+  right: clamp(-38px, 1vw, 24px);
+  transform: rotate(-8deg);
+  animation: floatRight 7.5s ease-in-out infinite alternate;
+}
+
+@keyframes floatLeft {
   from {
-    transform: scale(1);
+    transform: rotate(7deg) translateY(0);
   }
-
   to {
-    transform: scale(1.07);
+    transform: rotate(5deg) translateY(-10px);
   }
 }
 
-.hero__overlay {
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(circle at 50% 45%, rgba(17, 48, 34, 0.55) 0%, rgba(9, 29, 20, 0.92) 80%);
+@keyframes floatRight {
+  from {
+    transform: rotate(-8deg) translateY(0);
+  }
+  to {
+    transform: rotate(-6deg) translateY(-10px);
+  }
 }
 
 .hero__center {
   position: relative;
   z-index: 2;
   text-align: center;
-  max-width: 780px;
+  max-width: 660px;
   padding-block: 56px;
   display: grid;
   justify-items: center;
@@ -1621,6 +1653,21 @@ h3,
   .hero {
     position: relative;
     top: 0;
+    padding-bottom: 140px;
+  }
+
+  .hero__cup {
+    width: 185px;
+    bottom: -14px;
+    opacity: 0.85;
+  }
+
+  .hero__cup--left {
+    left: -34px;
+  }
+
+  .hero__cup--right {
+    right: -34px;
   }
 }
 
@@ -1661,7 +1708,8 @@ h3,
 
 @media (prefers-reduced-motion: reduce) {
 
-  .hero__media img,
+  .hero__cup--left,
+  .hero__cup--right,
   .marquee__track,
   .hero__badge-dot {
     animation: none !important;

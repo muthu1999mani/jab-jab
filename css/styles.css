@@ -414,32 +414,34 @@ h3,
 }
 
 .hero__cup--left {
-  left: clamp(-38px, 1vw, 24px);
+  left: clamp(-38px, -3vw, 24px);
   transform: rotate(7deg);
   animation: floatLeft 7s ease-in-out infinite alternate;
 }
 
 .hero__cup--right {
-  right: clamp(-38px, 1vw, 24px);
+  right: clamp(-38px, -3vw, 24px);
   transform: rotate(-8deg);
   animation: floatRight 7.5s ease-in-out infinite alternate;
 }
 
 @keyframes floatLeft {
   from {
-    transform: rotate(7deg) translateY(0);
+    transform: rotate(13deg) translateY(0);
   }
+
   to {
-    transform: rotate(5deg) translateY(-10px);
+    transform: rotate(11deg) translateY(-10px);
   }
 }
 
 @keyframes floatRight {
   from {
-    transform: rotate(-8deg) translateY(0);
+    transform: rotate(-14deg) translateY(0);
   }
+
   to {
-    transform: rotate(-6deg) translateY(-10px);
+    transform: rotate(-12deg) translateY(-10px);
   }
 }
 
@@ -1653,21 +1655,21 @@ h3,
   .hero {
     position: relative;
     top: 0;
-    padding-bottom: 140px;
+    padding-bottom: 275px;
   }
 
   .hero__cup {
-    width: 185px;
+    width: 300px;
     bottom: -14px;
     opacity: 0.85;
   }
 
   .hero__cup--left {
-    left: -34px;
+    left: -80px;
   }
 
   .hero__cup--right {
-    right: -34px;
+    right: -80px;
   }
 }
 
